@@ -20,10 +20,17 @@ If no Suitable Offer can be found the Manager will leave the Ship waiting until 
 Dialogue Trees are rewritten from Scratch, without any resemlance to the Vanilla ones. here are only the Manager-Specific Parts listed, for a full breakdown see DialogueTree (to be created; for the common Tree of all Entities)
 ## 2 - Operating Instructions
 ### 1 - Range Managment
-This Menu contains the Range Managment. How big the Range of the Manager can be depends on the Navigation Skill of the Manager. (Independent of Radar Extension of Station for now - subject to change!)
+This Menu contains the Range Managment. How big the Range of the Manager can be depends on the Navigation Skill of the Manager. a Range is basically either a Cluster/System, Sector or a Zone (aka Spaces) - These Settings are currently Independent of Radar Extension of Station for now - subject to change!
 * 0 Stars - Locked to current Sector (no Range Settings available)
 * 1 Star - 2 Slots for Range, 1 Sector and/or 2 Zones possible, maximum 1 Gate/blue Tube passage allowed
 * 2 Stars - 3 Slots, 1 Sector and/or 3 Zones possible, maximum 2 Gate passages possible
 * 3 Stars - 4 Slots, 1 Cluster, 1 Sector and/or 4 Zones possible, maximum of 4 Gate Passages
 * 4 Stars - 5 Slots, 2 Clusters, 2 Sectors and/or 5 Zones possible, maximum of 7 Gate Passages
 * 5 Stars - 6 Slots, 2 Clusters, 3 Sectors and/or 6 Zones possible, maximum of 11 Gate Passages (Galaxy Range also technically allowed, but no way to input it - this is intentional)
+There are also 3(4) Types of Ranges:
+* (just) Whitelisted Range (white) - any Space in the List is this, no direct interaction except Passage
+* Highway Range (Yellow) - Small Ships will use the Highways to do their Activities (Trading or Mining) in these Spaces
+* Jump Range (Blue) - Big Ships will use their Jumpdrive/Boosters to their Activities (Trading or Mining) in these Spaces
+* Jump and Highway Range (Green) - both Big and Small Ships travel to this Space
+Highway and Jump Range are verified when Range Settings change and Spaces where the respective Path from/to the station does not lie complete in the whitelist will not be accepted as Jump or Highway Range (but you can whitelist non-continonous Spaces, there is just not much sense to it ;) :D )
+Also the Position/Slot Number defines the Priority of the Range - lower Slots are preffered over higher Ones, so if you set Spaces very far away high in this List they will be preffered even if the nearby Offers or Ressource Fields are better/closer - this is by Design.
