@@ -5,7 +5,7 @@ This is a quick guide on how to set up a Station to use this Extension. It will 
 3. Talk to Manager and select "Convert to UT CAC"
 => now my Script is active
 4. Give Money to Manager for Startup (simple way is 5 - 5 - 5 in the new Manager Dialogue which gives him 125% of the Amount he requests, or 5 - 5 - 2 to give him a specific amount)
-5. Set up Ranges if desired (default is current Sector only) 2 - 1 in the Manager Dialogue
+5. Set up [[Ranges|Manager#1 - Range Managment]] if desired (default is current Sector only) 2 - 1 in the Manager Dialogue
 6. Assign Subordinates - either with the usual Vanilla way, or use the Simplified method of giving the whole Player Squad to the Manager with 4 - 1 in the Manager Dialogue (Note: Fight Ships wont be accepted by the Manager, they will end up without commander, but otherwise stay unaffected)
 
 
