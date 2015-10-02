@@ -17,7 +17,7 @@ When a Subordinate asks the Manager for a new Job (for example because he just f
 If no Suitable Offer can be found the Manager will leave the Ship waiting until it requests orders again because it didnt receive any (about 10 Minutes), then does the Search for Trades again.
 
 # Dialogue Tree of Manager
-Dialogue Trees are rewritten from Scratch, without any resemlance to the Vanilla ones. here are only the Manager-Specific Parts listed, for a full breakdown see DialogueTree (to be created; for the common Tree of all Entities)
+Dialogue Trees are rewritten from Scratch, without any resemlance to the Vanilla ones. here are only the Manager-Specific Parts listed, for a full breakdown see [[Dialogue Tree]] (for the common Tree of all Entities)
 ## 2 - Operating Instructions
 ### 1 - Range Managment
 This Menu contains the Range Managment. How big the Range of the Manager can be depends on the Navigation Skill of the Manager. a Range is basically either a Cluster/System, Sector or a Zone (aka Spaces) - These Settings are currently Independent of Radar Extension of Station for now - subject to change!
