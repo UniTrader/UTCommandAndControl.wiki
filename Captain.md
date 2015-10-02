@@ -17,10 +17,12 @@ Exactly what it says on the Tin - fly to a Zone and Mine a certain Mineral (and 
 also what it says on the Tin - fly to the specified Zone (this Command was/is primarily intended to test the movement Scripts but left in for now)
 ### Refuel
 The Captain checks if he needs a refuel and if yes tries to Refuel at the following Places:
+
 1. Currendly Docked/Parked Station
 2. Commander Object
 3. Current Sector
 4. Current Cluster
+
 Ranges are not accounted for yet, but usually he should always refill at the Homebase which stores enough Fuel for its Subordinates.
 ### Signalling
 Wait for Signals to Player Object or send them there
