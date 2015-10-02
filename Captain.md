@@ -41,7 +41,9 @@ As it says on the Tin: Fly to a certain Zone
 ## 2 - Operating Instructions
 ### Jump Type Setting
 This Setting switches between the 3 Operation Modes of the Jumpdrive:
+
 1. Beacon - Always jumps to Jump Beacons (if possible)
 2. Random - Always jumps to a random Object in the Jump Destination Sector (also fallback behavior if no JB was found)
 3. Auto - Prefers Jump Beacons, but also considers Random Jumps if the Beacons are not clear of enemies
+
 There is also an Option to Enable/Disable InSector-Jumps (Not implemented yet i think - doesnt affect behavior yet)
