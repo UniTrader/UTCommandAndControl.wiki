@@ -27,7 +27,7 @@ Wait for Signals to Player Object or send them there
 
 
 # Dialogue Tree of Captain
-Dialogue Trees are rewritten from Scratch, without any resemlance to the Vanilla ones. here are only the Captain-Specific Parts listed, for a full breakdown see DialogueTree (to be created; for the common Tree of all Entities)
+Dialogue Trees are rewritten from Scratch, without any resemlance to the Vanilla ones. here are only the Captain-Specific Parts listed, for a full breakdown see [[Dialogue Tree]] (for the common Tree of all Entities)
 ## 1 - Orders
 ### 1 - Combat
 Combat Orders have a reserved Slot Position, but are not implemented yet
