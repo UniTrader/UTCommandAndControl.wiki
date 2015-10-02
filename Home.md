@@ -5,4 +5,4 @@ Best read these first to get a hang of this:
 
 1. [[How to use (quickstart)]]
 2. [[Dialogue Tree]]
-3. [[Manager]]]
+3. [[Manager]]
