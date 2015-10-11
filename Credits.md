@@ -9,6 +9,7 @@
 * Aloid
 * Vim Razz
 * YorrickVander
+* solloxr
 
 
 ### Thanks to Egosoft
