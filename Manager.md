@@ -41,5 +41,5 @@ There are also 3(4) Types of Ranges:
 * Jump Range (Blue) - Big Ships will use their Jumpdrive/Boosters to their Activities (Trading or Mining) in these Spaces
 * Jump and Highway Range (Green) - both Big and Small Ships travel to this Space
 
-Highway and Jump Range are verified when Range Settings change and Spaces where the respective Path from/to the station does not lie complete in the whitelist will not be accepted as Jump or Highway Range (but you can whitelist non-continonous Spaces, there is just not much sense to it ;) :D )
-Also the Position/Slot Number defines the Priority of the Range - lower Slots are preffered over higher Ones, so if you set Spaces very far away high in this List they will be preffered even if the nearby Offers or Ressource Fields are better/closer - this is by Design.
+Highway and Jump Range are verified when Range Settings change and Spaces where the respective Path from/to the station does not lie complete in the whitelist will not be accepted as Jump or Highway Range (but you can whitelist non-continonous Spaces, there is just not much sense to it ;) :D )//
+Also the Position/Slot Number defines the Priority of the Range - lower Slots Numbers are preffered over higher Ones, so if you set Spaces very far away high in this List they will be preffered even if the nearby Offers or Ressource Fields are better/closer - this is by Design.
