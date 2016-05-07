@@ -1,4 +1,5 @@
-This is a quick guide on how to set up a Station to use this Extension.It will not explain detailed Config, this is Job of the individual Pages.
+This is a quick guide on how to set up a Station to use this Extension.
+It will not explain detailed Config, this is Job of the individual Pages.
 
 # Quickstart with the Manager
 1. Select/Build a Station you want to use this Script with
